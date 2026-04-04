@@ -27,12 +27,17 @@ Think of a skill as a detailed rubric or lab manual, except the reader is an AI 
 
 ### In Claude.ai (recommended starting point)
 
-This is the simplest way to get started. No terminal or coding experience is required.
+This is the simplest way to get started. No terminal or coding experience is required. There are two approaches, depending on whether you want the skill available everywhere or only within a specific project.
 
-1. Download the `SKILL.md` file from this repository (click the file, then click the download icon, or click "Raw" and save the page).
-2. Open [claude.ai](https://claude.ai) and create a new **Project** (or open an existing one for your course).
-3. In the Project's knowledge base, click **Add content** and upload the `SKILL.md` file.
-4. Start a conversation inside that Project and ask Claude to map your CLOs. For example:
+**Option A: Install account-wide via Customize (recommended)**
+
+This makes the skill available in all your conversations and in Cowork.
+
+1. Download this repository as a ZIP file (on the repository's main page, click the green **Code** button, then **Download ZIP**).
+2. Open [claude.ai](https://claude.ai). In the left sidebar, click **Customize** (the toolbox icon), then go to **Skills**.
+3. Click the **+** button, then **+ Create skill**, and upload the ZIP file.
+4. The skill will appear in your Skills list. Make sure its toggle is turned on.
+5. Start any conversation and ask Claude to map your CLOs. For example:
 
    > Here are the CLOs from my Thermodynamics syllabus. Map them to ABET Student Outcomes.
    >
@@ -40,16 +45,26 @@ This is the simplest way to get started. No terminal or coding experience is req
    > 2. Evaluate the performance of power cycles and refrigeration cycles using thermodynamic efficiency metrics.
    > 3. ...
 
-Claude will read the skill, follow its instructions, and produce the alignment table, narrative justifications, and coverage summary.
+Claude will recognize that the request matches the skill, load it, and produce the alignment table, narrative justifications, and coverage summary. You can also upload your syllabus as a PDF or paste your CLOs directly.
 
-You can also upload your syllabus as a PDF or paste your CLOs directly into the conversation. The skill works with however you provide the information.
+> **Note:** The ZIP file must contain the skill folder at the root level. If your ZIP contains `abet-clo-mapper/SKILL.md` (not just a loose `SKILL.md`), you're set.
+
+**Option B: Add to a specific Project's knowledge base**
+
+If you prefer to limit the skill to a particular project (for example, a project dedicated to your accreditation work):
+
+1. Download the `SKILL.md` file from this repository.
+2. Open or create a **Project** in Claude.ai.
+3. In the Project's knowledge base, click **Add content** and upload the `SKILL.md` file.
+4. Start a conversation inside that Project and ask Claude to map your CLOs.
+
+This approach keeps the skill scoped to one project, which is useful if you have many skills and want to keep things organized. The skill will not be active in conversations outside this project.
 
 ### In Claude's Cowork (desktop agent)
 
-If you use Claude's desktop application with Cowork:
+If you installed the skill account-wide via Customize (Option A above), it is already available in Cowork — no additional setup needed.
 
-1. Place the `SKILL.md` file in the folder you point Cowork at (or in a subfolder).
-2. Ask Cowork to map CLOs from a syllabus file in that same folder. For example:
+If you prefer to work with the file directly, you can also place the `SKILL.md` file in the folder you point Cowork at (or in a subfolder). Then ask Cowork to map CLOs from a syllabus file in that same folder:
 
    > Read the syllabus PDF in this folder and map the course learning outcomes to ABET Student Outcomes.
 
